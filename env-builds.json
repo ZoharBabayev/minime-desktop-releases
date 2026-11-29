@@ -1,5 +1,11 @@
 {
   "dev": {
-    "reserved": 1
+    "reserved": 1,
+    "version": "1.0.10-dev.1",
+    "build": 1,
+    "commit": "04134affbef0bff3b890d00d59e121160e71fee3",
+    "published": "2026-11-29T22:59:34Z",
+    "ui": "49e31b0e01b030896ae59799f38165d3fde2d6082a549a1a5d9b9ee1694bb604",
+    "native": "5590c90d60db6082b0ea4eb071f26d4cd02ea981fe8b402dddce695dc32e0b0f"
   }
 }
