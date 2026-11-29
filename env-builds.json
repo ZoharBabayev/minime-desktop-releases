@@ -7,5 +7,8 @@
     "published": "2026-11-29T23:09:04Z",
     "ui": "49e31b0e01b030896ae59799f38165d3fde2d6082a549a1a5d9b9ee1694bb604",
     "native": "5590c90d60db6082b0ea4eb071f26d4cd02ea981fe8b402dddce695dc32e0b0f"
+  },
+  "integration": {
+    "reserved": 1
   }
 }
