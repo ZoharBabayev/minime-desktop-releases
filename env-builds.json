@@ -10,11 +10,11 @@
   },
   "integration": {
     "reserved": 7,
-    "version": "1.0.10-integration.6",
-    "build": 6,
-    "commit": "1e6f7a7e95e1101faa9d01fb4cd2f4c76ac4682a",
-    "published": "2026-11-30T12:21:37Z",
-    "ui": "274fcbd4ea82454dab8e3d666b650458176767ed8d0723ba1e0b0ccc4e0da701",
+    "version": "1.0.10-integration.7",
+    "build": 7,
+    "commit": "4ad7015518d27ee46eb34d4f1906adab014cf4c6",
+    "published": "2026-11-30T15:31:51Z",
+    "ui": "8fed0bb09539b30a726b5b86247e130ab46bb2d656e378c661541a577937b2ad",
     "native": "5590c90d60db6082b0ea4eb071f26d4cd02ea981fe8b402dddce695dc32e0b0f"
   }
 }
