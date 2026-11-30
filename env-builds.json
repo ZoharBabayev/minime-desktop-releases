@@ -1,6 +1,6 @@
 {
   "dev": {
-    "reserved": 6,
+    "reserved": 7,
     "version": "1.0.10-dev.6",
     "build": 6,
     "commit": "53fac8f9d7f87da71e5628d230af1986fb2cebf2",
