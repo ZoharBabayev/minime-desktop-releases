@@ -9,7 +9,7 @@
     "native": "5590c90d60db6082b0ea4eb071f26d4cd02ea981fe8b402dddce695dc32e0b0f"
   },
   "integration": {
-    "reserved": 3,
+    "reserved": 4,
     "version": "1.0.10-integration.3",
     "build": 3,
     "commit": "1117baaf526e9511f7316db59cf36b9f6de21918",
