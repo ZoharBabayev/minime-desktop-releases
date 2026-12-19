@@ -1,11 +1,11 @@
 {
   "dev": {
     "reserved": 51,
-    "version": "1.0.14-dev.50",
-    "build": 50,
-    "commit": "f63c0c018bcbc24a17990170d7f636dff42a10c3",
-    "published": "2026-12-19T13:02:16Z",
-    "ui": "1192f456ed453036f195b56148469e2c693a6443de6c8f56c3909ea04f9abc99",
+    "version": "1.0.14-dev.51",
+    "build": 51,
+    "commit": "1ac4ab223bd7056aa09bd9747a520262068dcdb9",
+    "published": "2026-12-19T13:26:22Z",
+    "ui": "931ad0ebba9eade950b792afcbd2eede79d43d618ce99eecca2b2a604777ed7c",
     "native": "7014fc1afff236d0882bb92285dad027f10e83fee6103b155c85dd17df29826f"
   },
   "integration": {
